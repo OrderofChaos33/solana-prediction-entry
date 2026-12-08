@@ -1,0 +1,25 @@
+{
+  "programId": "3G3zXLQgYMuhTSPetD8i3e9iUvsyW4oZHsVWEd3dbEQq",
+  "cluster": "devnet",
+  "steps": {
+    "fundAuthority": "5544WVjJk8Cc6Ra5CbgDcJgupP31jNhhXG6nVoXDH5fUaqv3W3r9DDa9fNCUEqZGnaYyGfqv5gwubXxfiCT6WaPC",
+    "createMarket": "5uSTqqGn7y9a5yg8Cms75oyhqM3fACaaGjy3p5dvUhCgiJ4CpDtoUBS2tJsaTJyiUAWJhm6fcjaBfNPusd3cvaWU",
+    "aliceBuyYes": "J1WCw9htprVCtRwn1dH75CF4RCP6Lmas56FkkbTt824QToUKrqTVJyWpJZ6JcnGGbfW9pfQyRseXbCXjYFek9LL",
+    "bobBuyNo": "59zYwtsPQQkAkz3YzGa1NsxDo42fAwh9Z7iXTWwq23Xf2fnHxXZcZJQcdcFZr6ssCh7V8DS1Ch3kwr4GFiUSqb9z",
+    "aliceBuyNo": "3n5fgskXXQMjLS3ppCvVMgdCQ39i4oAyZDqpzcUuxdMbHzn1LhCWDnak7B8TftaFz2kB564aGFiqk7ZtwB8G8uWz",
+    "resolve": "5HeZQ5mb1hyb1Xt94RLeB9sn5tCBYqBJNxfPyZksNRBienf9QZQepLjZbXCWdApretHYpfqmDHMHPMVjLcafjLM5",
+    "aliceClaim": "Ns28aAMbYuZwzt3vAwce36Hvr9WBCXMWknmmYsgA8umkK9WFDBymb26n1e4fNTDQUmjxqRTuER3VR9mxAfxd73s",
+    "bobClaimError": "failed as expected"
+  },
+  "accounts": {
+    "authority": "BdN4ttYoP7CoHCeEwHq5Eqa2re9yfw4U6rqN6qJYMeHp",
+    "alice": "3A7LS53ML7skckZLn1mrJapPbT3McE4TJZzj8HavppMy",
+    "bob": "4AffoyTwY2S3MaU6mGJweN4D3yetY61bWDMpyCgG5dHh"
+  },
+  "market": "6RHQxJVj412M9caZMSDv8YhtmdXQE5HggaQ4c3SSJput",
+  "vault": "2gctdDMnB4oJuY63YaMUdqaayXpXmxbFWNYqp3QhCjig",
+  "results": {
+    "aliceReceivedApproxSol": 0.749995,
+    "expectedPoolSol": 0.75
+  }
+}

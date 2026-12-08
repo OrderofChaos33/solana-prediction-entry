@@ -1,0 +1,3 @@
+program/target/
+client/node_modules/
+**/*-keypair.json

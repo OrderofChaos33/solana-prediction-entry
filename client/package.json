@@ -1,0 +1,1 @@
+{"dependencies":{"@solana/web3.js":"^1.95.3"},"description":"Devnet client + lifecycle demo + integration tests for the SINCOR Solana prediction market program","name":"sincor-prediction-market-client","private":true,"scripts":{"demo":"node demo.js","test":"node test.js"},"version":"0.1.0"}
